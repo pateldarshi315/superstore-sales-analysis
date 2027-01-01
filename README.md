@@ -12,7 +12,7 @@ Analysis of the Sample Superstore dataset (9,994 order lines, 2014-2017) using P
 
 ## Files
 - `analysis.py`: analysis code
-- `Superstore Sales Analysis Report.pdf`: full report with charts
+- `report.pdf`: full report with charts
 
 ## How to run
 1. Download the [dataset from Kaggle](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final)
